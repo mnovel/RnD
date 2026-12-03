@@ -53,8 +53,8 @@ RnD/
 | --- | --- | --- |
 | [Operating System](Server/Operating%20System/README.md) | Ubuntu 22.04: INSTALL, HARDENING, TROUBLESHOOTING | Lengkap |
 | | Ubuntu 24.04: INSTALL, HARDENING, TROUBLESHOOTING | Lengkap |
-| | Windows 10: INSTALL, HARDENING | TROUBLESHOOTING belum ada |
-| | Windows 11: INSTALL, HARDENING | TROUBLESHOOTING belum ada |
+| | Windows 10: INSTALL, HARDENING, TROUBLESHOOTING | Lengkap |
+| | Windows 11: INSTALL, HARDENING, TROUBLESHOOTING | Lengkap |
 | [Services](Server/Services/README.md) | Docker, FreeIPA, Grafana (Prometheus & Loki), MySQL, NFS, Nginx, PostgreSQL, Redis, Rsyslog, Supervisor | Lengkap |
 
 ### Security
