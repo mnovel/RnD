@@ -14,15 +14,13 @@ Struktur ini dirancang agar:
 
 ```text
 Windows/
-├── 10/
+├── Windows 10/
 │   ├── INSTALL.md
-│   ├── HARDENING.md
-│   └── TROUBLESHOOTING.md
+│   └── HARDENING.md
 │
-├── 11/
+├── Windows 11/
 │   ├── INSTALL.md
-│   ├── HARDENING.md
-│   └── TROUBLESHOOTING.md
+│   └── HARDENING.md
 │
 └── README.md
 ```
@@ -46,7 +44,7 @@ Windows/
 📂 Lokasi:
 
 ```text
-Windows/10/
+Windows/Windows 10/
 ```
 
 ---
@@ -66,7 +64,7 @@ Windows/10/
 📂 Lokasi:
 
 ```text
-Windows/11/
+Windows/Windows 11/
 ```
 
 ---
@@ -79,7 +77,7 @@ Setiap versi Windows **WAJIB** memiliki file berikut:
 | ------------------ | ---------------------------------------- |
 | INSTALL.md         | Panduan instalasi OS & konfigurasi dasar |
 | HARDENING.md       | Security hardening sesuai best practice  |
-| TROUBLESHOOTING.md | Masalah umum Windows & solusi teknis     |
+| TROUBLESHOOTING.md | Masalah umum Windows & solusi teknis (belum tersedia) |
 
 ---
 

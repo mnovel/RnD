@@ -1,3 +1,9 @@
+# 📑 Panduan Instalasi & Konfigurasi **UFW (Uncomplicated Firewall)**
+
+Dokumentasi firewall host pada Ubuntu Server: kebijakan default, aturan port, validasi, dan pemulihan akses.
+
+---
+
 ## 🧰 Prasyarat
 
 - OS : **Ubuntu Server 22.04 / 24.04 LTS**

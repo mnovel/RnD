@@ -1,8 +1,3 @@
-Siap 👍
-Berikut **`README.md — Operating System Documentation Index`** sebagai **root / top-level index** yang menggabungkan **Linux (Ubuntu Server)** dan **Windows**, konsisten, audit-ready, dan enterprise-grade.
-
----
-
 # Operating System Documentation Index
 
 Dokumentasi ini berisi **standar instalasi, hardening, dan troubleshooting sistem operasi** yang digunakan pada lingkungan **production, data center, dan enterprise**.
@@ -35,15 +30,13 @@ Operating-System/
 │   └── README.md
 │
 ├── Windows/
-│   ├── 10/
+│   ├── Windows 10/
 │   │   ├── INSTALL.md
-│   │   ├── HARDENING.md
-│   │   └── TROUBLESHOOTING.md
+│   │   └── HARDENING.md
 │   │
-│   ├── 11/
+│   ├── Windows 11/
 │   │   ├── INSTALL.md
-│   │   ├── HARDENING.md
-│   │   └── TROUBLESHOOTING.md
+│   │   └── HARDENING.md
 │   │
 │   └── README.md
 │
