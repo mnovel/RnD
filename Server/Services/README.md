@@ -19,6 +19,9 @@ contoh memakai Ubuntu Server 24.04 LTS.
 | RSyslog | [RSyslog/README.md](RSyslog/README.md) | Log terpusat: server penerima dan client pengirim |
 | Supervisor | [Supervisor/README.md](Supervisor/README.md) | Menjaga proses aplikasi tetap berjalan (queue worker, daemon) |
 
+Folder `Grafana/` mengelompokkan dua stack observability (Prometheus dan Loki);
+indeksnya ada di [Grafana/README.md](Grafana/README.md).
+
 ## Pola dokumen layanan
 
 Setiap dokumen layanan berisi, berurutan:

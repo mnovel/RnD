@@ -12,8 +12,12 @@ pola nama yang sama agar mudah dicari dan diaudit.
 
 ```text
 RnD/
+├── AI/                         Otomasi & layanan AI
+│   └── N8N/
 ├── Backup/                     Pencadangan & sinkronisasi data
 │   └── Rsync/
+├── Docker/                     Aplikasi container (compose stack)
+│   └── WAHA/
 ├── Security/                   Keamanan host & jaringan
 │   ├── Fail2Ban/
 │   └── UFW/
@@ -66,6 +70,18 @@ RnD/
 | --- | --- |
 | [Rsync](Backup/Rsync/README.md) | Instalasi dan konfigurasi rsync untuk sinkronisasi/pencadangan |
 
+### AI & Otomasi
+
+| Dokumen | Isi |
+| --- | --- |
+| [N8N](AI/N8N/README.md) | n8n + PostgreSQL dengan Docker Compose |
+
+### Docker (aplikasi container)
+
+| Dokumen | Isi |
+| --- | --- |
+| [WAHA](Docker/WAHA/README.md) | WhatsApp HTTP API (Core) dengan Docker Compose |
+
 ### Templates
 
 | Berkas | Dipakai untuk |
@@ -76,8 +92,9 @@ RnD/
 
 ## Konvensi
 
-- **Satu topik, satu folder.** Setiap folder wajib punya `README.md` berisi
-  indeks dan tujuan folder itu.
+- **Satu topik, satu folder.** Setiap folder kategori atau topik punya
+  `README.md` sebagai indeks. Folder versi OS dikecualikan karena isinya hanya
+  berkas baku (`Ubuntu/24.04/`, `Windows/11/`).
 - **Nama berkas baku:** `INSTALL.md` (pasang & konfigurasi awal),
   `HARDENING.md` (pengerasan & kepatuhan), `TROUBLESHOOTING.md` (gejala,
   penyebab, solusi).
