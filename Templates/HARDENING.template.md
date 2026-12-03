@@ -1,57 +1,57 @@
-# Hardening Template
+# Template Hardening
 
-## Overview
+## Ringkasan
 
-Security hardening guide for system configuration and vulnerability mitigation.
+Panduan pengerasan keamanan untuk konfigurasi sistem dan mitigasi kerentanan.
 
-## Prerequisites
+## Prasyarat
 
-- Administrative access
-- System documentation
-- Security compliance requirements
+- Akses administratif
+- Dokumentasi sistem
+- Persyaratan kepatuhan keamanan
 
-## Hardening Checklist
+## Checklist Hardening
 
-### 1. Access Control
+### 1. Kontrol Akses
 
-- [ ] Disable unnecessary user accounts
-- [ ] Implement strong password policies
-- [ ] Enable multi-factor authentication
-- [ ] Configure least privilege access
+- [ ] Nonaktifkan akun pengguna yang tidak diperlukan
+- [ ] Terapkan kebijakan password yang kuat
+- [ ] Aktifkan autentikasi multi-faktor
+- [ ] Terapkan akses dengan hak minimum (least privilege)
 
-### 2. Network Security
+### 2. Keamanan Jaringan
 
-- [ ] Disable unnecessary services
-- [ ] Configure firewall rules
-- [ ] Close unused ports
-- [ ] Enable encryption for data in transit
+- [ ] Nonaktifkan service yang tidak diperlukan
+- [ ] Konfigurasikan aturan firewall
+- [ ] Tutup port yang tidak dipakai
+- [ ] Aktifkan enkripsi untuk data yang dikirim
 
-### 3. System Configuration
+### 3. Konfigurasi Sistem
 
-- [ ] Apply latest security patches
-- [ ] Disable deprecated protocols
-- [ ] Remove unnecessary software
-- [ ] Configure logging and monitoring
+- [ ] Terapkan patch keamanan terbaru
+- [ ] Nonaktifkan protokol yang sudah usang
+- [ ] Hapus perangkat lunak yang tidak diperlukan
+- [ ] Konfigurasikan logging dan monitoring
 
-### 4. Data Protection
+### 4. Perlindungan Data
 
-- [ ] Enable data encryption at rest
-- [ ] Implement backup strategy
-- [ ] Configure audit logging
-- [ ] Secure sensitive configuration files
+- [ ] Aktifkan enkripsi data saat disimpan
+- [ ] Terapkan strategi pencadangan
+- [ ] Konfigurasikan audit log
+- [ ] Amankan berkas konfigurasi yang sensitif
 
-### 5. Monitoring & Maintenance
+### 5. Monitoring & Perawatan
 
-- [ ] Enable security alerts
-- [ ] Schedule regular updates
-- [ ] Review access logs
-- [ ] Conduct security assessments
+- [ ] Aktifkan peringatan keamanan
+- [ ] Jadwalkan pembaruan rutin
+- [ ] Tinjau log akses secara berkala
+- [ ] Lakukan penilaian keamanan berkala
 
-## Implementation
+## Implementasi
 
-Follow each section and document completion status.
+Ikuti setiap bagian dan catat status penyelesaiannya.
 
-## References
+## Referensi
 
-- Security compliance standards
-- Best practices documentation
+- Standar kepatuhan keamanan
+- Dokumentasi praktik terbaik

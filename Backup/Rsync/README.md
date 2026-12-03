@@ -1,39 +1,40 @@
-# 🚀 Rsync Installation Guide for Ubuntu 24.04
+# 🚀 Panduan Instalasi Rsync di Ubuntu 24.04
 
-Complete documentation for installing and configuring rsync on Ubuntu 24.04 (Noble Numbat).
+Dokumentasi lengkap untuk instalasi dan konfigurasi rsync pada Ubuntu 24.04
+(Noble Numbat).
 
-## 🧰 Prerequisites
+## 🧰 Prasyarat
 - Ubuntu 24.04 LTS
-- User with sudo privileges
-- Active internet connection
+- User dengan hak `sudo`
+- Koneksi internet aktif
 
-## 🔄 STEP 1: System Update
+## 🔄 STEP 1: Update Sistem
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
 
-## 📦 STEP 2: Rsync Installation
+## 📦 STEP 2: Instalasi Rsync
 ```bash
 sudo apt install rsync -y
 ```
 
-## ✅ STEP 3: Verify Installation
+## ✅ STEP 3: Verifikasi Instalasi
 ```bash
 rsync --version
 ```
-Expected output:
+Output yang diharapkan:
 ```
 rsync  version 3.2.7  protocol version 31
 ...
 ```
 
-## ⚙️ STEP 4: Basic Configuration (Optional)
-### 4.1 Create rsync daemon configuration file:
+## ⚙️ STEP 4: Konfigurasi Dasar (Opsional)
+### 4.1 Buat berkas konfigurasi daemon rsync:
 ```bash
 sudo nano /etc/rsyncd.conf
 ```
 
-### 4.2 Basic configuration example:
+### 4.2 Contoh konfigurasi dasar:
 ```ini
 [backup]
     path = /path/to/backup
@@ -44,33 +45,33 @@ sudo nano /etc/rsyncd.conf
     gid = root
 ```
 
-## 🚦 STEP 5: Run as Service (Optional)
+## 🚦 STEP 5: Jalankan sebagai Service (Opsional)
 ```bash
 sudo systemctl enable rsync
 sudo systemctl start rsync
 sudo systemctl status rsync
 ```
 
-## 🛠️ STEP 6: Common Rsync Commands
-| Command | Description |
+## 🛠️ STEP 6: Perintah Rsync yang Sering Dipakai
+| Perintah | Keterangan |
 |---------|-------------|
-| `rsync -avz /source/ /destination/` | Local synchronization |
-| `rsync -avz -e ssh user@remote:/remote/dir/ /local/dir/` | Download from remote |
-| `rsync -avz -e ssh /local/dir/ user@remote:/remote/dir/` | Upload to remote |
-| `rsync -avz --delete /source/ /destination/` | Sync with deletion of extraneous files |
-| `rsync -avz --dry-run --delete -e ssh /source/ /destination/` | Dry-run remote sync with deletion preview |
+| `rsync -avz /source/ /destination/` | Sinkronisasi lokal |
+| `rsync -avz -e ssh user@remote:/remote/dir/ /local/dir/` | Unduh dari remote |
+| `rsync -avz -e ssh /local/dir/ user@remote:/remote/dir/` | Unggah ke remote |
+| `rsync -avz --delete /source/ /destination/` | Sinkronisasi sekaligus menghapus berkas yang tidak ada di sumber |
+| `rsync -avz --dry-run --delete -e ssh /source/ /destination/` | Uji (dry-run) sinkronisasi remote dengan pratinjau penghapusan |
 
-## 🔍 STEP 7: Important Rsync Options
-| Option | Function |
+## 🔍 STEP 7: Opsi Rsync Penting
+| Opsi | Fungsi |
 |--------|----------|
-| `-a` | Archive mode (preserve permissions) |
-| `-v` | Verbose output |
-| `-z` | Compression during transfer |
-| `-h` | Human-readable output |
-| `--progress` | Show transfer progress |
-| `--exclude` | Exclude specific files/directories |
-| `--delete` | Delete files in destination not present in source |
-| `--dry-run` | Simulation mode (no real changes) |
+| `-a` | Mode arsip (mempertahankan permission) |
+| `-v` | Output verbose |
+| `-z` | Kompresi saat transfer |
+| `-h` | Output dalam satuan yang mudah dibaca |
+| `--progress` | Menampilkan progres transfer |
+| `--exclude` | Mengecualikan berkas/direktori tertentu |
+| `--delete` | Menghapus berkas di tujuan yang tidak ada di sumber |
+| `--dry-run` | Mode simulasi (tidak ada perubahan nyata) |
 
 ## 🗑️ STEP 8: Uninstall Rsync
 ```bash
@@ -78,10 +79,10 @@ sudo apt remove rsync -y
 ```
 
 ## 📌 STEP 9: Troubleshooting
-- **Permission denied**: Ensure user has access to directories
-- **Connection refused**: Check if rsync daemon is running (`sudo systemctl status rsync`)
-- **SSH issues**: For remote transfers, verify SSH is working properly
+- **Permission denied**: pastikan user punya akses ke direktori yang dibaca/ditulis
+- **Connection refused**: cek apakah daemon rsync berjalan (`sudo systemctl status rsync`)
+- **Masalah SSH**: untuk transfer remote, pastikan SSH berfungsi normal
 
-## 🔗 References
-- Manual page: `man rsync`
-- Ubuntu documentation: https://help.ubuntu.com/community/rsync
+## 🔗 Referensi
+- Halaman manual: `man rsync`
+- Dokumentasi Ubuntu: https://help.ubuntu.com/community/rsync
