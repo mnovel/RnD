@@ -174,7 +174,7 @@ Jika hostname belum FQDN:
 sudo hostnamectl set-hostname sehat.rsud.internal
 ```
 
-### 3.4 Install FreeIPA client
+### 3.4 Instal FreeIPA Client
 
 ```bash
 sudo apt install freeipa-client -y

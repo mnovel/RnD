@@ -8,7 +8,7 @@ Dokumentasi lengkap untuk instalasi dan konfigurasi rsync pada Ubuntu 24.04
 - User dengan hak `sudo`
 - Koneksi internet aktif
 
-## 🔄 STEP 1: Update Sistem
+## 🔄 STEP 1: Perbarui Sistem
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
@@ -73,7 +73,7 @@ sudo systemctl status rsync
 | `--delete` | Menghapus berkas di tujuan yang tidak ada di sumber |
 | `--dry-run` | Mode simulasi (tidak ada perubahan nyata) |
 
-## 🗑️ STEP 8: Uninstall Rsync
+## 🗑️ STEP 8: Uninstal Rsync
 ```bash
 sudo apt remove rsync -y
 ```

@@ -1,4 +1,4 @@
-# Operating System Documentation Index
+# Indeks Dokumentasi Sistem Operasi
 
 Dokumentasi ini berisi **standar instalasi, hardening, dan troubleshooting sistem operasi** yang digunakan pada lingkungan **production, data center, dan enterprise**.
 
@@ -53,7 +53,7 @@ Operating-System/
 
 #### 🔹 Ubuntu Server 22.04 LTS
 
-- Status: **Stable / Production Ready**
+- Status: **Stabil / Siap Produksi**
 - Digunakan untuk:
 
   - VM Production
@@ -62,13 +62,13 @@ Operating-System/
 
 #### 🔹 Ubuntu Server 24.04 LTS
 
-- Status: **Latest LTS**
+- Status: **LTS Terbaru**
 - Digunakan untuk:
 
   - Deployment baru
   - Container Host
   - Kubernetes Node
-  - High Security Environment
+  - Lingkungan Keamanan Tinggi
 
 ---
 
@@ -76,7 +76,7 @@ Operating-System/
 
 #### 🔹 Windows 10 Pro
 
-- Status: **Stable / Production**
+- Status: **Stabil / Produksi**
 - Digunakan untuk:
 
   - Client production
@@ -86,7 +86,7 @@ Operating-System/
 
 #### 🔹 Windows 11 Pro
 
-- Status: **Current & Future Standard**
+- Status: **Standar Saat Ini & Masa Depan**
 - Digunakan untuk:
 
   - Endpoint modern
@@ -102,19 +102,19 @@ Setiap sistem operasi **WAJIB** memiliki file berikut:
 | Dokumen            | Deskripsi                               |
 | ------------------ | --------------------------------------- |
 | INSTALL.md         | Instalasi OS & konfigurasi dasar        |
-| HARDENING.md       | Security hardening sesuai best practice |
+| HARDENING.md       | Hardening keamanan sesuai praktik terbaik |
 | TROUBLESHOOTING.md | Masalah umum & solusi teknis            |
 
 ---
 
-## 🔐 Security & Compliance
+## 🔐 Keamanan & Kepatuhan
 
 Dokumentasi hardening mengacu pada:
 
 - CIS Benchmark (Linux & Windows)
 - Microsoft Security Baseline
-- Best Practice Firewall & Network
-- Principle of Least Privilege
+- Praktik Terbaik Firewall & Jaringan
+- Prinsip Hak Akses Minimum (Least Privilege)
 - Audit & Logging
 
 > ⚠️ **Catatan Penting:**

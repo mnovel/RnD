@@ -14,7 +14,7 @@ systemctl status ufw
 
 ---
 
-## 2. Masalah Network
+## 2. Masalah Jaringan
 
 ```bash
 ip a
@@ -62,7 +62,7 @@ sudo iptables -L -n
 
 ---
 
-## 6. Debug Boot / System Error
+## 6. Debug Boot / Error Sistem
 
 ```bash
 journalctl -p err -xb

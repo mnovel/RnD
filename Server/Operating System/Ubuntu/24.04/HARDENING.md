@@ -4,7 +4,7 @@ Dokumen ini berisi **hardening dasar–menengah** untuk Ubuntu Server 24.04 (pro
 
 ---
 
-## 1. SSH Hardening
+## 1. Hardening SSH
 
 Edit konfigurasi SSH:
 
@@ -57,7 +57,7 @@ sudo systemctl start fail2ban
 
 ---
 
-## 4. Kernel & Network Hardening (sysctl)
+## 4. Hardening Kernel & Jaringan (sysctl)
 
 ```bash
 sudo nano /etc/sysctl.d/99-hardening.conf
@@ -76,7 +76,7 @@ fs.protected_symlinks = 1
 fs.protected_hardlinks = 1
 ```
 
-Apply:
+Terapkan:
 
 ```bash
 sudo sysctl --system
@@ -84,7 +84,7 @@ sudo sysctl --system
 
 ---
 
-## 5. Automatic Security Update
+## 5. Pembaruan Keamanan Otomatis
 
 ```bash
 sudo apt install unattended-upgrades -y
@@ -102,9 +102,9 @@ sudo systemctl enable auditd
 
 ---
 
-# 7. User & Password Policy Hardening
+## 7. Hardening Kebijakan User & Password
 
-## 7.1 Set Default Password Policy (Global)
+## 7.1 Atur Kebijakan Password Default (Global)
 
 Edit file:
 
@@ -122,9 +122,9 @@ PASS_WARN_AGE   7
 
 Artinya:
 
-* Password expired 90 hari
+* Password kedaluwarsa setelah 90 hari
 * Minimal 7 hari sebelum bisa diganti lagi
-* Warning 7 hari sebelum expired
+* Peringatan 7 hari sebelum kedaluwarsa
 
 ---
 
@@ -145,7 +145,7 @@ sudo chage -d 0 novel
 
 ---
 
-## 7.4 Setup SSH Key Login
+## 7.4 Siapkan Login dengan SSH Key
 
 ```bash
 sudo mkdir -p /home/novel/.ssh
@@ -163,12 +163,12 @@ sudo nano /home/novel/.ssh/authorized_keys
 
 ---
 
-## 8. Additional Hardening (Recommended)
+## 8. Hardening Tambahan (Rekomendasi)
 
-* Disable unused services (`systemctl list-unit-files`)
+* Nonaktifkan service yang tidak dipakai (`systemctl list-unit-files`)
 * Gunakan SSH key dengan passphrase
 * Batasi user dalam group sudo
-* Pertimbangkan disable root SSH login setelah admin user siap:
+* Pertimbangkan menonaktifkan login root via SSH setelah user admin siap:
 
   ```
   PermitRootLogin no
@@ -178,12 +178,12 @@ sudo nano /home/novel/.ssh/authorized_keys
 
 ## 9. Checklist Hardening
 
-* [x] SSH key only
+* [x] Hanya login dengan SSH key
 * [x] Firewall aktif
 * [x] Fail2Ban
-* [x] Kernel hardening
-* [x] Auto security update
-* [x] Audit logging
-* [x] Password policy 90 hari
-* [x] Non-root sudo user
-* [x] Force change password first login
+* [x] Hardening kernel
+* [x] Pembaruan keamanan otomatis
+* [x] Logging audit
+* [x] Kebijakan password 90 hari
+* [x] User sudo non-root
+* [x] Wajib ganti password saat login pertama

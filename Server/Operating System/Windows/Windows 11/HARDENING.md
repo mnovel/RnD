@@ -1,4 +1,4 @@
-# HARDENING.md — Windows 11 (Production)
+# HARDENING.md — Windows 11 (Produksi)
 
 ## 1. Tujuan
 
@@ -12,12 +12,12 @@ Dilakukan setelah **INSTALL.md**.
 
 ---
 
-## 2. Account & Authentication Hardening
+## 2. Hardening Akun & Autentikasi
 
-### 2.1 User Account
+### 2.1 Akun Pengguna
 
 - Gunakan **Local Account**
-- Nonaktifkan user tidak digunakan
+- Nonaktifkan akun yang tidak digunakan
 - Ganti nama default Administrator (opsional)
 
 Cek user:
@@ -28,13 +28,13 @@ net user
 
 ---
 
-### 2.2 Password Policy
+### 2.2 Kebijakan Password
 
 Rekomendasi:
 
 - Minimum 12 karakter
-- Complexity enabled
-- Lockout policy aktif
+- Kompleksitas aktif
+- Kebijakan lockout aktif
 
 Path:
 
@@ -44,10 +44,10 @@ secpol.msc > Account Policies
 
 ---
 
-## 3. Windows Update & Patch Management
+## 3. Windows Update & Manajemen Patch
 
-- Automatic Update **ON**
-- Jangan menunda security update
+- Pembaruan otomatis **ON**
+- Jangan menunda pembaruan keamanan
 
 Cek status:
 
@@ -57,7 +57,7 @@ Get-HotFix
 
 ---
 
-## 4. Windows Security / Defender Hardening
+## 4. Windows Security / Hardening Defender
 
 ### 4.1 Microsoft Defender
 
@@ -76,16 +76,16 @@ Windows Security > Virus & threat protection
 
 ---
 
-### 4.2 Defender Exclusion
+### 4.2 Pengecualian Defender
 
 Tambahkan **hanya jika diperlukan** untuk aplikasi internal.
-⚠️ Jangan exclude seluruh drive.
+⚠️ Jangan mengecualikan seluruh drive.
 
 ---
 
 ## 5. Firewall Hardening
 
-### 5.1 Firewall Status
+### 5.1 Status Firewall
 
 Pastikan semua profile **ON**:
 
@@ -95,12 +95,12 @@ Get-NetFirewallProfile
 
 ---
 
-### 5.2 Firewall Rules
+### 5.2 Aturan Firewall
 
-Best practice:
+Praktik terbaik:
 
-- Default: Block inbound
-- Allow hanya:
+- Default: blokir inbound
+- Izinkan hanya:
 
   - RDP (jika digunakan)
   - Aplikasi internal
@@ -110,7 +110,7 @@ Best practice:
 
 ## 6. Remote Desktop (RDP) Hardening
 
-### 6.1 RDP Configuration
+### 6.1 Konfigurasi RDP
 
 - Aktifkan **Network Level Authentication (NLA)**
 - Batasi user RDP
@@ -123,19 +123,19 @@ Settings > System > Remote Desktop
 
 ---
 
-### 6.2 RDP Protection
+### 6.2 Proteksi RDP
 
 Rekomendasi:
 
 - Batasi IP via firewall
 - Ubah port RDP (opsional)
-- Disable RDP jika tidak digunakan
+- Nonaktifkan RDP jika tidak digunakan
 
 ---
 
-## 7. Service & Feature Hardening
+## 7. Hardening Service & Fitur
 
-### 7.1 Disable Service Tidak Digunakan
+### 7.1 Nonaktifkan Service yang Tidak Digunakan
 
 Contoh umum:
 
@@ -152,7 +152,7 @@ services.msc
 
 ---
 
-### 7.2 Windows Features
+### 7.2 Fitur Windows
 
 - Disable SMBv1
 
@@ -162,19 +162,19 @@ Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol
 
 ---
 
-## 8. Network Hardening
+## 8. Hardening Jaringan
 
-- Disable Network Discovery (jika tidak diperlukan)
+- Nonaktifkan Network Discovery (jika tidak diperlukan)
 - Nonaktifkan file sharing publik
 - Pastikan DNS trusted
 
 ---
 
-## 9. Application & Startup Hardening
+## 9. Hardening Aplikasi & Startup
 
-### 9.1 Startup Apps
+### 9.1 Aplikasi Startup
 
-- Disable startup tidak perlu
+- Nonaktifkan startup yang tidak perlu
 
 ```
 Task Manager > Startup
@@ -184,15 +184,15 @@ Task Manager > Startup
 
 ### 9.2 Scheduled Tasks
 
-- Review scheduled task mencurigakan
-- Disable task yang tidak dikenal
+- Tinjau scheduled task yang mencurigakan
+- Nonaktifkan task yang tidak dikenal
 
 ---
 
 ## 10. Logging & Audit
 
-- Aktifkan logging login success & failure
-- Review Event Viewer berkala
+- Aktifkan logging login berhasil & gagal
+- Tinjau Event Viewer secara berkala
 
 ```
 Event Viewer > Windows Logs
@@ -210,10 +210,10 @@ Rekomendasi:
 
 ---
 
-## 12. Physical & Boot Security
+## 12. Keamanan Fisik & Boot
 
-- Auto-lock screen aktif
-- Disable boot USB (jika memungkinkan)
+- Kunci layar otomatis aktif
+- Nonaktifkan boot dari USB (jika memungkinkan)
 - Password BIOS / UEFI
 - Secure Boot aktif (default Windows 11)
 
@@ -221,11 +221,11 @@ Rekomendasi:
 
 ## 13. Checklist Hardening
 
-- [ ] Local account digunakan
-- [ ] Password policy aktif
+- [ ] Akun lokal digunakan
+- [ ] Kebijakan password aktif
 - [ ] Windows Update aktif
-- [ ] Defender aktif & updated
+- [ ] Defender aktif & diperbarui
 - [ ] Firewall aktif
-- [ ] RDP dibatasi / disabled
-- [ ] SMBv1 disabled
+- [ ] RDP dibatasi / dinonaktifkan
+- [ ] SMBv1 dinonaktifkan
 - [ ] Backup tersedia

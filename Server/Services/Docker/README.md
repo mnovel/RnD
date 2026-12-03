@@ -125,7 +125,7 @@ Jika muncul pesan **Hello from Docker!**, maka instalasi berhasil 🎉
 
 ---
 
-## 🗑️ STEP 11: Uninstall Docker
+## 🗑️ STEP 11: Uninstal Docker
 Jika ingin menghapus Docker sepenuhnya:
 
 ```bash

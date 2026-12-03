@@ -119,7 +119,7 @@ sudo systemctl restart mysql
 
 ---
 
-## 🗑️ STEP 9: Uninstall MySQL
+## 🗑️ STEP 9: Uninstal MySQL
 ```bash
 sudo apt remove --purge mysql-server mysql-client mysql-common -y
 sudo apt autoremove -y
@@ -139,4 +139,4 @@ sudo rm -rf /etc/mysql /var/lib/mysql
 ## 📚 Referensi
 - [Dokumentasi Resmi MySQL](https://dev.mysql.com/doc/)
 - [Panduan Ubuntu MySQL](https://ubuntu.com/server/docs/databases-mysql)
-- [Best Practices Keamanan MySQL](https://dev.mysql.com/doc/refman/8.0/en/security.html)
+- [Praktik Terbaik Keamanan MySQL](https://dev.mysql.com/doc/refman/8.0/en/security.html)

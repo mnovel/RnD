@@ -54,7 +54,7 @@ sudo apt upgrade -y
 sudo apt install supervisor -y
 ```
 
-## 1.3 Enable & Start Service
+## 1.3 Aktifkan & Jalankan Service
 
 ```bash
 sudo systemctl enable supervisor
@@ -339,5 +339,5 @@ Masalah umum:
 
 * Dokumentasi resmi Supervisor
 * Ubuntu Server Guide
-* Best Practice Process Management Linux
+* Praktik Terbaik Manajemen Proses Linux
 * Dokumentasi Laravel Queue (jika digunakan untuk worker Laravel)

@@ -37,7 +37,7 @@ menggunakan backend **iptables / nftables**.
 
 ## 🌐 STEP 1: Instalasi **UFW**
 
-### 1.1 Update Sistem
+### 1.1 Perbarui Sistem
 
 ```bash
 sudo apt update && sudo apt upgrade -y
@@ -49,7 +49,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install ufw -y
 ```
 
-### 1.3 Enable & Start Service
+### 1.3 Aktifkan & Jalankan Service
 
 ```bash
 sudo systemctl enable ufw
@@ -141,7 +141,7 @@ sudo ufw reload
 
 ---
 
-## ✅ STEP 5: Validasi & Testing
+## ✅ STEP 5: Validasi & Pengujian
 
 ### 5.1 Cek Status
 
@@ -149,7 +149,7 @@ sudo ufw reload
 sudo ufw status numbered
 ```
 
-### 5.2 Test Manual
+### 5.2 Uji Manual
 
 Dari client lain:
 

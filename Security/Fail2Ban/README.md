@@ -40,19 +40,19 @@ tidak membutuhkan server terpusat.
 
 ## 🌐 STEP 1: Instalasi Fail2Ban
 
-### 1.1 Update Sistem
+### 1.1 Perbarui Sistem
 
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
 
-### 1.2 Install Fail2Ban
+### 1.2 Instal Fail2Ban
 
 ```bash
 sudo apt install fail2ban -y
 ```
 
-### 1.3 Enable & Start Service
+### 1.3 Aktifkan & Jalankan Service
 
 ```bash
 sudo systemctl enable fail2ban
@@ -137,7 +137,7 @@ enabled = true
 enabled = true
 ```
 
-### 4.3 Custom Service
+### 4.3 Service Kustom
 
 Buat filter di:
 
@@ -213,7 +213,7 @@ banaction = iptables-multiport
 
 ---
 
-## 🧪 STEP 8: Testing Manual
+## 🧪 STEP 8: Uji Manual
 
 Simulasi gagal login SSH dari IP lain:
 

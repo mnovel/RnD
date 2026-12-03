@@ -5,7 +5,7 @@
 * OS         : Ubuntu Server 22.04 LTS
 * Arsitektur : amd64
 * Tipe       : VM / Bare Metal
-* Role       : Production Server
+* Peran      : Server Produksi
 
 ---
 
@@ -19,7 +19,7 @@
 
 ---
 
-### 2.2 Network Configuration (Static IP)
+### 2.2 Konfigurasi Jaringan (IP Statis)
 
 Rekomendasi menggunakan IP statis.
 
@@ -33,7 +33,7 @@ DNS        : 1.1.1.1, 8.8.8.8
 
 ---
 
-### 2.3 Storage Configuration
+### 2.3 Konfigurasi Penyimpanan
 
 Rekomendasi partisi:
 
@@ -54,15 +54,15 @@ Gunakan **LVM** bila memungkinkan.
 
 ---
 
-## 3. Post Installation
+## 3. Pasca Instalasi
 
-Update sistem:
+Perbarui sistem:
 
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
 
-Install paket dasar:
+Instal paket dasar:
 
 ```bash
 sudo apt install -y \

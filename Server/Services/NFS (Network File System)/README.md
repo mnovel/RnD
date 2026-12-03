@@ -25,7 +25,7 @@ Dokumentasi lengkap untuk membagikan folder antara server dan client menggunakan
 
 ## 🖥️ STEP 1: Konfigurasi NFS Server
 
-### 1.1 Install Paket NFS Server
+### 1.1 Instal Paket NFS Server
 ```bash
 sudo apt update
 sudo apt install nfs-kernel-server -y
@@ -63,7 +63,7 @@ showmount -e localhost
 
 ## 💻 STEP 2: Konfigurasi NFS Client
 
-### 2.1 Install Paket NFS Client
+### 2.1 Instal Paket NFS Client
 ```bash
 sudo apt update
 sudo apt install nfs-common -y
@@ -125,7 +125,7 @@ ls /mnt/shared
 
 ---
 
-### 3.2 Opsi B – Konfigurasi via systemd (Best Practice)
+### 3.2 Opsi B – Konfigurasi via systemd (Praktik Terbaik)
 
 Untuk deployment **production** atau aplikasi kritis, pendekatan dengan `systemd mount unit` lebih disarankan. Dengan ini, mount dikelola seperti service sehingga dapat dipantau, dikontrol, dan diatur dependensinya.
 
@@ -214,7 +214,7 @@ Before=nginx.service php8.3-fpm.service
 
 ---
 
-## 🗑️ STEP 6: Uninstall NFS
+## 🗑️ STEP 6: Uninstal NFS
 
 ### Di Server:
 ```bash
@@ -241,5 +241,5 @@ sudo apt remove --purge nfs-common -y
 
 ## 📚 Referensi
 - [Ubuntu NFS Documentation](https://ubuntu.com/server/docs/service-nfs)
-- [NFS Best Practices](https://help.ubuntu.com/community/NFSv4Howto)
+- [Praktik Terbaik NFS](https://help.ubuntu.com/community/NFSv4Howto)
 - [NFS Security Guide](https://linux.die.net/man/5/exports)

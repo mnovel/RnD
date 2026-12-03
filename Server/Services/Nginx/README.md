@@ -697,7 +697,7 @@ http://<ip-server>/info.php
 
 ---
 
-## 🗑️ STEP 7: Uninstall PHP (Jika Perlu)
+## 🗑️ STEP 7: Uninstal PHP (Jika Perlu)
 
 ```bash
 sudo apt remove --purge php* -y

@@ -1,4 +1,4 @@
-# TROUBLESHOOTING.md — Windows 10 (Production)
+# TROUBLESHOOTING.md — Windows 10 (Produksi)
 
 Dokumen ini berisi panduan troubleshooting umum Windows 10 pada sistem produksi,
 melengkapi **INSTALL.md** dan **HARDENING.md**.
@@ -20,7 +20,7 @@ berstatus `Stopped`.
 
 ---
 
-## 2. Masalah Network
+## 2. Masalah Jaringan
 
 ```powershell
 ipconfig /all
@@ -162,7 +162,7 @@ dan riwayat: `Get-WinEvent -LogName "Microsoft-Windows-WindowsUpdateClient/Opera
 
 ---
 
-## 7. Boot / System Error
+## 7. Boot / Error Sistem
 
 Cek integritas sistem (butuh restart untuk sebagian perbaikan):
 
@@ -178,7 +178,7 @@ Cek error saat boot:
 Get-WinEvent -FilterHashtable @{LogName='System'; Level=1,2} -MaxEvents 30
 ```
 
-Safe Mode: tahan `Shift` saat klik **Restart**, lalu
+Mode Aman (Safe Mode): tahan `Shift` saat klik **Restart**, lalu
 `Troubleshoot > Advanced options > Startup Settings > Restart`.
 
 Bila sistem tidak mau boot sama sekali, gunakan Windows Recovery Environment

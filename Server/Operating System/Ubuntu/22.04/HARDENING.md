@@ -4,7 +4,7 @@ Dokumen ini berisi hardening dasar–menengah untuk Ubuntu Server 22.04 (product
 
 ---
 
-## 1. SSH Hardening
+## 1. Hardening SSH
 
 Edit konfigurasi SSH:
 
@@ -47,7 +47,7 @@ sudo ufw status verbose
 
 ---
 
-## 3. Fail2Ban (Brute Force Protection)
+## 3. Fail2Ban (Proteksi Brute Force)
 
 ```bash
 sudo apt install fail2ban -y
@@ -57,7 +57,7 @@ sudo systemctl start fail2ban
 
 ---
 
-## 4. Kernel & Network Hardening
+## 4. Hardening Kernel & Jaringan
 
 ```bash
 sudo nano /etc/sysctl.d/99-hardening.conf
@@ -76,7 +76,7 @@ fs.protected_symlinks = 1
 fs.protected_hardlinks = 1
 ```
 
-Apply:
+Terapkan:
 
 ```bash
 sudo sysctl --system
@@ -84,7 +84,7 @@ sudo sysctl --system
 
 ---
 
-## 5. Automatic Security Update
+## 5. Pembaruan Keamanan Otomatis
 
 ```bash
 sudo apt install unattended-upgrades -y
@@ -93,9 +93,9 @@ sudo dpkg-reconfigure unattended-upgrades
 
 ---
 
-# 6. User & Password Policy Hardening
+## 6. Hardening Kebijakan User & Password
 
-## 6.1 Set Default Password Expiry (Global)
+## 6.1 Atur Masa Berlaku Password Default (Global)
 
 Edit:
 
@@ -113,9 +113,9 @@ PASS_WARN_AGE   7
 
 Artinya:
 
-* Password expired 90 hari
+* Password kedaluwarsa setelah 90 hari
 * Minimal 7 hari sebelum bisa diganti lagi
-* Warning 7 hari sebelum expired
+* Peringatan 7 hari sebelum kedaluwarsa
 
 ---
 
@@ -136,7 +136,7 @@ sudo chage -d 0 novel
 
 ---
 
-## 6.4 Setup SSH Key Login
+## 6.4 Siapkan Login dengan SSH Key
 
 ```bash
 sudo mkdir -p /home/novel/.ssh
@@ -165,12 +165,12 @@ sudo systemctl enable auditd
 
 ## 8. Checklist Hardening
 
-* [x] SSH key only
+* [x] Hanya login dengan SSH key
 * [x] Firewall aktif
 * [x] Fail2Ban
-* [x] Kernel hardening
-* [x] Auto security update
-* [x] Audit logging
-* [x] Password expired 90 hari
-* [x] Non-root sudo user
-* [x] Force change password first login
+* [x] Hardening kernel
+* [x] Pembaruan keamanan otomatis
+* [x] Logging audit
+* [x] Password kedaluwarsa setelah 90 hari
+* [x] User sudo non-root
+* [x] Wajib ganti password saat login pertama

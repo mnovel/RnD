@@ -362,7 +362,7 @@ Cek:
 docker compose ps
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 NAME         STATUS
@@ -388,7 +388,7 @@ docker inspect \
   prometheus
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 healthy
@@ -408,7 +408,7 @@ docker inspect \
   grafana
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 healthy
@@ -546,7 +546,7 @@ Cek:
 docker compose ps
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 NAME            STATUS
@@ -577,7 +577,7 @@ Cek port:
 ss -lntp | grep 9100
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 LISTEN 0 4096 0.0.0.0:9100
@@ -849,16 +849,16 @@ Site
 
 ---
 
-# 🔄 STEP 20: Management
+# 🔄 STEP 20: Manajemen
 
-### Start
+### Mulai
 
 ```bash
 cd /opt/monitoring
 docker compose up -d
 ```
 
-### Stop
+### Hentikan
 
 ```bash
 docker compose stop
@@ -870,7 +870,7 @@ docker compose stop
 docker compose restart
 ```
 
-### Update Image
+### Perbarui Image
 
 ```bash
 docker compose pull
@@ -883,7 +883,7 @@ docker compose up -d
 docker compose ps
 ```
 
-### Logs
+### Log
 
 ```bash
 docker compose logs -f
@@ -1013,7 +1013,7 @@ Hanya `monitoring01` yang diperbolehkan melakukan scrape Node Exporter.
 | Disk Prometheus cepat penuh                 | Retention/series tinggi   | Evaluasi retention               |
 | Node Exporter tidak menampilkan host metric | Mount `/host` bermasalah  | Cek volume Node Exporter         |
 
-### Test Node Exporter
+### Uji Node Exporter
 
 Dari `monitoring01`:
 
@@ -1033,7 +1033,7 @@ Semua target harus:
 UP
 ```
 
-### Test Prometheus Query
+### Uji Query Prometheus
 
 Query:
 
@@ -1041,7 +1041,7 @@ Query:
 up
 ```
 
-Expected:
+Output yang diharapkan:
 
 ```text
 monitoring01    1
@@ -1072,7 +1072,7 @@ node_filesystem_avail_bytes
 
 # 📊 STEP 24: Pengembangan Monitoring
 
-## Phase 1 — Infrastructure
+## Tahap 1 — Infrastruktur
 
 ```text
 Node Exporter
@@ -1087,7 +1087,7 @@ Node Exporter
 └── Uptime
 ```
 
-## Phase 2 — PostgreSQL
+## Tahap 2 — PostgreSQL
 
 ```text
 PostgreSQL
@@ -1102,7 +1102,7 @@ PostgreSQL
           └── Replication
 ```
 
-## Phase 3 — Docker
+## Tahap 3 — Docker
 
 ```text
 Docker
@@ -1115,7 +1115,7 @@ Docker
           └── Container Status
 ```
 
-## Phase 4 — Application
+## Tahap 4 — Aplikasi
 
 ```text
 Nginx

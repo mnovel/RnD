@@ -14,7 +14,7 @@ systemctl status ufw
 
 ---
 
-## 2. Masalah Network
+## 2. Masalah Jaringan
 
 ```bash
 ip a

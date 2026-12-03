@@ -65,7 +65,7 @@ Redis server v=7.x.x
 
 ---
 
-## 1.3 Enable & Start Service
+## 1.3 Aktifkan & Jalankan Service
 
 ```bash
 sudo systemctl enable redis-server

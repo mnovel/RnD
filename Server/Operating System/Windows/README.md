@@ -1,4 +1,4 @@
-# Windows Documentation Index
+# Indeks Dokumentasi Windows
 
 Dokumentasi ini berisi panduan **instalasi, hardening, dan troubleshooting** untuk berbagai versi **Microsoft Windows** yang digunakan pada lingkungan **production, enterprise, dan operasional internal**.
 
@@ -33,7 +33,7 @@ Windows/
 
 ### 🔹 Windows 10 Pro
 
-- Status: **Stable / Production Ready**
+- Status: **Stabil / Siap Produksi**
 - Support hingga: **Oktober 2025**
 - Digunakan untuk:
 
@@ -53,13 +53,13 @@ Windows/Windows 10/
 
 ### 🔹 Windows 11 Pro
 
-- Status: **Current & Future Standard**
-- Support aktif: **Yes**
+- Status: **Standar Saat Ini & Masa Depan**
+- Dukungan aktif: **Ya**
 - Digunakan untuk:
 
   - Deployment baru
   - Endpoint modern
-  - High Security Environment
+  - Lingkungan Keamanan Tinggi
   - Sistem dengan TPM & Secure Boot
   - Client enterprise
 
@@ -78,19 +78,19 @@ Setiap versi Windows **WAJIB** memiliki file berikut:
 | File               | Deskripsi                                |
 | ------------------ | ---------------------------------------- |
 | INSTALL.md         | Panduan instalasi OS & konfigurasi dasar |
-| HARDENING.md       | Security hardening sesuai best practice  |
+| HARDENING.md       | Hardening keamanan sesuai praktik terbaik |
 | TROUBLESHOOTING.md | Masalah umum Windows & solusi teknis     |
 
 ---
 
-## 🔐 Security & Compliance
+## 🔐 Keamanan & Kepatuhan
 
 Dokumentasi hardening mengacu pada:
 
 - CIS Benchmark Windows 10 & Windows 11
 - Microsoft Security Baseline
-- Principle of Least Privilege
-- Windows Defender & Firewall Best Practice
+- Prinsip Hak Akses Minimum (Least Privilege)
+- Praktik Terbaik Windows Defender & Firewall
 - Audit & Event Logging (Event Viewer)
 
 > ⚠️ **Catatan:**
@@ -120,8 +120,8 @@ Dokumentasi ini ditujukan untuk:
 ## 🚀 Rencana Pengembangan
 
 - [ ] Template Windows Kiosk / Display
-- [ ] CIS Benchmark Mapping Detail
-- [ ] PowerShell Auto Hardening Script
-- [ ] Group Policy (GPO) Reference
+- [ ] Pemetaan Detail CIS Benchmark
+- [ ] Skrip Hardening Otomatis PowerShell
+- [ ] Referensi Group Policy (GPO)
 - [ ] Diagram Arsitektur Endpoint
 - [ ] Integrasi ke SIEM / Logging Server

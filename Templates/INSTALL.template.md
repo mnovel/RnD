@@ -36,7 +36,7 @@ Dokumentasi ini menjelaskan cara **instalasi, konfigurasi, dan validasi**
 
 ## 🌐 STEP 1: Instalasi **<NAMA_SERVICE>**
 
-### 1.1 Update Sistem
+### 1.1 Perbarui Sistem
 
 ```bash
 <command update os>
@@ -48,7 +48,7 @@ Dokumentasi ini menjelaskan cara **instalasi, konfigurasi, dan validasi**
 <command install service>
 ```
 
-### 1.3 Enable & Start Service
+### 1.3 Aktifkan & Jalankan Service
 
 ```bash
 systemctl enable <service>
@@ -125,7 +125,7 @@ systemctl restart <service>
 
 ---
 
-## ✅ STEP 5: Validasi & Testing
+## ✅ STEP 5: Validasi & Pengujian
 
 ### 5.1 Cek Status
 
@@ -133,7 +133,7 @@ systemctl restart <service>
 systemctl status <service>
 ```
 
-### 5.2 Test Manual
+### 5.2 Uji Manual
 
 ```bash
 <command test>
@@ -141,7 +141,7 @@ systemctl status <service>
 
 Pastikan:
 
-- Service **running**
+- Service **berjalan**
 - Tidak ada error log
 - Fungsi utama berjalan
 
@@ -201,8 +201,8 @@ Masalah umum:
 
 ## 📎 Referensi
 
-- Official Documentation **<NAMA_SERVICE>**
+- Dokumentasi Resmi **<NAMA_SERVICE>**
 - CIS Benchmark (jika ada)
-- Vendor / Community Best Practice
+- Praktik Terbaik Vendor / Komunitas
 
 ---

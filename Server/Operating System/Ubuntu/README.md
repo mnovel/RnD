@@ -1,4 +1,4 @@
-# Ubuntu Server Documentation Index
+# Indeks Dokumentasi Ubuntu Server
 
 Dokumentasi ini berisi panduan **instalasi, hardening, dan troubleshooting** untuk berbagai versi **Ubuntu Server** yang digunakan pada lingkungan **production, data center, dan enterprise**.
 
@@ -33,7 +33,7 @@ Ubuntu/
 
 ### 🔹 Ubuntu Server 22.04 LTS (Jammy Jellyfish)
 
-- Status: **Stable / Production Ready**
+- Status: **Stabil / Siap Produksi**
 - Support hingga: **2032 (ESM)**
 - Digunakan untuk:
 
@@ -51,14 +51,14 @@ Ubuntu/22.04/
 
 ### 🔹 Ubuntu Server 24.04 LTS (Noble Numbat)
 
-- Status: **Latest LTS**
+- Status: **LTS Terbaru**
 - Support hingga: **2034 (ESM)**
 - Digunakan untuk:
 
   - Deployment baru
   - Container Host
   - Kubernetes Node
-  - High Security Environment
+  - Lingkungan Keamanan Tinggi
 
 📂 Lokasi:
 
@@ -75,18 +75,18 @@ Setiap versi Ubuntu **WAJIB** memiliki file berikut:
 | File               | Deskripsi                                |
 | ------------------ | ---------------------------------------- |
 | INSTALL.md         | Panduan instalasi OS & konfigurasi dasar |
-| HARDENING.md       | Security hardening sesuai best practice  |
+| HARDENING.md       | Hardening keamanan sesuai praktik terbaik |
 | TROUBLESHOOTING.md | Masalah umum & solusi                    |
 
 ---
 
-## 🔐 Security & Compliance
+## 🔐 Keamanan & Kepatuhan
 
 Dokumentasi hardening mengacu pada:
 
 - CIS Benchmark Ubuntu Server
-- Best Practice SSH & Firewall
-- Principle of Least Privilege
+- Praktik Terbaik SSH & Firewall
+- Prinsip Hak Akses Minimum (Least Privilege)
 - Audit & Logging (systemd / journald)
 
 > ⚠️ **Catatan:**
@@ -111,8 +111,8 @@ Dokumentasi ini ditujukan untuk:
 
 - [ ] Tambah Ubuntu 20.04 (Legacy)
 - [ ] CIS Benchmark Mapping Detail
-- [ ] Bash Auto Hardening Script
-- [ ] Ansible Role Ubuntu Hardening
+- [ ] Skrip Hardening Otomatis Bash
+- [ ] Role Ansible Hardening Ubuntu
 - [ ] Diagram Arsitektur
 
 ---

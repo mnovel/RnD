@@ -1,11 +1,11 @@
-# INSTALL.md — Windows 11 (Production)
+# INSTALL.md — Windows 11 (Produksi)
 
 ## 1. Informasi Umum
 
 - OS : Windows 11 Pro (64-bit)
 - Arsitektur : amd64 (x64)
 - Tipe : VM / Bare Metal
-- Role : Production System / Client / Monitoring
+- Peran : Sistem Produksi / Client / Monitoring
 
 ---
 
@@ -26,7 +26,7 @@
 
 ---
 
-### 2.2 Network Configuration (Static IP – Rekomendasi)
+### 2.2 Konfigurasi Jaringan (IP Statis – Rekomendasi)
 
 Gunakan IP statis untuk sistem produksi.
 
@@ -53,7 +53,7 @@ Control Panel > Network and Sharing Center > Change adapter settings
 
 ---
 
-### 2.3 Storage Configuration
+### 2.3 Konfigurasi Penyimpanan
 
 Rekomendasi partisi:
 
@@ -70,7 +70,7 @@ Catatan:
 
 ---
 
-### 2.4 User & Remote Access
+### 2.4 User & Akses Remote
 
 - Buat **Local User** (non-Microsoft Account)
 - User memiliki hak **Administrator**
@@ -83,7 +83,7 @@ Remote Access:
 
 ---
 
-## 3. Post Installation
+## 3. Pasca Instalasi
 
 ### 3.1 Windows Update
 
@@ -96,9 +96,9 @@ Status : You're up to date
 
 ---
 
-### 3.2 Install Paket / Software Dasar
+### 3.2 Instal Paket / Perangkat Lunak Dasar
 
-Rekomendasi software dasar:
+Perangkat lunak dasar yang direkomendasikan:
 
 - Google Chrome / Mozilla Firefox
 - 7-Zip
@@ -109,7 +109,7 @@ Rekomendasi software dasar:
 
 ---
 
-### 3.3 Enable OpenSSH Client (Opsional)
+### 3.3 Aktifkan OpenSSH Client (Opsional)
 
 Aktifkan melalui:
 
@@ -138,5 +138,5 @@ Get-NetIPAddress
 Pastikan:
 
 - IP sesuai konfigurasi
-- Network aktif
+- Jaringan aktif
 - Sistem berjalan normal

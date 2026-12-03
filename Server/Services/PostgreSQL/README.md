@@ -168,7 +168,7 @@ sudo ufw allow 5432
 
 ---
 
-## 🗑️ STEP 10: Uninstall PostgreSQL
+## 🗑️ STEP 10: Uninstal PostgreSQL
 
 ```bash
 sudo apt remove --purge postgresql postgresql-contrib -y

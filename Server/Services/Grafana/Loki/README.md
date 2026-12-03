@@ -597,5 +597,5 @@ docker logs -f promtail
 - Grafana Documentation
 - Loki Documentation
 - Promtail Documentation
-- Grafana Labs Best Practices
+- Praktik Terbaik Grafana Labs
 - CIS Ubuntu Benchmark

@@ -1,4 +1,4 @@
-# TROUBLESHOOTING.md — Windows 11 (Production)
+# TROUBLESHOOTING.md — Windows 11 (Produksi)
 
 Dokumen ini berisi panduan troubleshooting umum Windows 11 pada sistem produksi,
 melengkapi **INSTALL.md** dan **HARDENING.md**.
@@ -22,7 +22,7 @@ TPM mati, Windows Update dan BitLocker bisa menolak berjalan.
 
 ---
 
-## 2. Masalah Network
+## 2. Masalah Jaringan
 
 ```powershell
 ipconfig /all
@@ -171,7 +171,7 @@ Confirm-SecureBootUEFI
 
 ---
 
-## 7. Boot / System Error
+## 7. Boot / Error Sistem
 
 ```powershell
 sfc /scannow
@@ -180,7 +180,7 @@ DISM /Online /Cleanup-Image /RestoreHealth
 Get-WinEvent -FilterHashtable @{LogName='System'; Level=1,2} -MaxEvents 30
 ```
 
-Safe Mode: tahan `Shift` saat klik **Restart**, lalu
+Mode Aman (Safe Mode): tahan `Shift` saat klik **Restart**, lalu
 `Troubleshoot > Advanced options > Startup Settings > Restart`.
 
 Bila sistem tidak mau boot, gunakan Windows Recovery Environment (`WinRE`)

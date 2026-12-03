@@ -198,7 +198,7 @@ sudo systemctl restart rsyslog
 
 ---
 
-### 3.4 Permission file log (WAJIB)
+### 3.4 Izin file log (WAJIB)
 
 ```bash
 sudo chown root:adm /var/log/nginx/*.log

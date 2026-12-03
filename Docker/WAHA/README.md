@@ -42,7 +42,7 @@ pada **Ubuntu 22.04 / 24.04 LTS** untuk lingkungan **production / data center / 
 
 ## 🌐 STEP 1: Deployment WAHA
 
-### 1.1 Buat Direktori Project
+### 1.1 Buat Direktori Proyek
 
 ```bash
 mkdir -p /opt/waha
@@ -51,7 +51,7 @@ cd /opt/waha
 
 ---
 
-### 1.2 Download Template Docker Compose
+### 1.2 Unduh Template Docker Compose
 
 ```bash
 wget -O docker-compose.yaml https://raw.githubusercontent.com/devlikeapro/waha/refs/heads/core/docker-compose.yaml
@@ -79,7 +79,7 @@ services:
 
 ---
 
-### 1.4 Generate File `.env`
+### 1.4 Buat File `.env`
 
 ```bash
 docker compose run --no-deps -v "$(pwd)":/app/env waha init-waha /app/env
@@ -97,7 +97,7 @@ Akan menghasilkan kredensial:
 
 ---
 
-### 1.5 Hardening Credential (WAJIB)
+### 1.5 Hardening Kredensial (WAJIB)
 
 Generate key:
 
@@ -133,7 +133,7 @@ docker compose up -d
 
 ## 🖥️ STEP 2: Konfigurasi Server
 
-### 2.1 Binding Port (Default Aman)
+### 2.1 Binding Port (Aman Secara Default)
 
 Default:
 
@@ -145,7 +145,7 @@ Default:
 
 ---
 
-### 2.2 (Opsional) Expose ke Network
+### 2.2 (Opsional) Buka Akses ke Jaringan
 
 Edit:
 
@@ -168,7 +168,7 @@ docker compose up -d
 
 ---
 
-### 2.3 Environment Penting
+### 2.3 Variabel Environment Penting
 
 ```env
 WAHA_API_KEY=
@@ -222,7 +222,7 @@ X-Api-Key: <WAHA_API_KEY>
 
 ---
 
-## ✅ STEP 5: Validasi & Testing
+## ✅ STEP 5: Validasi & Pengujian
 
 ### 5.1 Cek Container
 
@@ -240,7 +240,7 @@ docker compose logs -f
 
 ---
 
-### 5.3 Test API
+### 5.3 Uji API
 
 ```bash
 curl http://localhost:3000/api/sessions
@@ -258,7 +258,7 @@ curl http://localhost:3000/api/sessions
 
 ## 🔐 STEP 6: Keamanan
 
-### Best Practice:
+### Praktik Terbaik:
 
 * Jangan expose langsung ke internet
 * Gunakan reverse proxy
@@ -277,7 +277,7 @@ ufw allow 3000/tcp
 
 ## 🌐 STEP 7: Reverse Proxy (Nginx)
 
-### 7.1 Install & Config
+### 7.1 Instalasi & Konfigurasi
 
 ```bash
 apt install nginx
@@ -314,7 +314,7 @@ server {
 
 ---
 
-### 7.3 Apply Config
+### 7.3 Terapkan Konfigurasi
 
 ```bash
 nginx -t
@@ -332,7 +332,7 @@ certbot --nginx -d <DOMAIN>
 
 ---
 
-### Update `.env`
+### Perbarui `.env`
 
 ```
 WAHA_BASE_URL=https://<DOMAIN>
@@ -348,7 +348,7 @@ docker compose restart
 
 ## 🔄 STEP 9: Operasional
 
-### Update WAHA
+### Perbarui WAHA
 
 ```bash
 docker compose pull
@@ -365,7 +365,7 @@ docker compose restart
 
 ---
 
-### Stop
+### Hentikan
 
 ```bash
 docker compose down
@@ -373,7 +373,7 @@ docker compose down
 
 ---
 
-### Logs
+### Log
 
 ```bash
 docker compose logs -f
@@ -414,5 +414,5 @@ docker compose logs -f
 
 * WAHA GitHub (Core Branch)
 * Docker Documentation
-* Best Practice Reverse Proxy & API Security
+* Praktik Terbaik Reverse Proxy & Keamanan API
 

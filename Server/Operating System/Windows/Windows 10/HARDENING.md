@@ -1,4 +1,4 @@
-# HARDENING.md — Windows 10 (Production)
+# HARDENING.md — Windows 10 (Produksi)
 
 ## 1. Tujuan
 
@@ -13,9 +13,9 @@ Digunakan setelah **INSTALL.md** selesai.
 
 ---
 
-## 2. User & Account Hardening
+## 2. Hardening User & Akun
 
-### 2.1 Local Account
+### 2.1 Akun Lokal
 
 - Gunakan **Local Account**, bukan Microsoft Account
 - Nonaktifkan akun yang tidak digunakan
@@ -29,15 +29,15 @@ net user
 
 ---
 
-### 2.2 Password Policy
+### 2.2 Kebijakan Password
 
 Rekomendasi:
 
 - Minimum 12 karakter
 - Kombinasi huruf besar, kecil, angka, simbol
-- Password expiration aktif (opsional)
+- Masa berlaku password aktif (opsional)
 
-Set via:
+Atur melalui:
 
 ```
 secpol.msc > Account Policies > Password Policy
@@ -48,7 +48,7 @@ secpol.msc > Account Policies > Password Policy
 ## 3. Windows Update & Patch
 
 - Aktifkan **Automatic Updates**
-- Jangan menunda update security
+- Jangan menunda pembaruan keamanan
 
 Cek status:
 
@@ -77,7 +77,7 @@ Windows Security > Virus & threat protection
 
 ---
 
-### 4.2 Defender Exclusions (Jika Aplikasi Internal)
+### 4.2 Pengecualian Defender (Jika Aplikasi Internal)
 
 Tambahkan **hanya jika diperlukan**, misalnya:
 
@@ -106,12 +106,12 @@ Get-NetFirewallProfile
 
 ---
 
-### 5.2 Inbound Rules
+### 5.2 Aturan Inbound
 
-Best practice:
+Praktik terbaik:
 
-- Block semua inbound default
-- Allow hanya:
+- Blokir semua inbound secara default
+- Izinkan hanya:
 
   - RDP (jika digunakan)
   - Aplikasi internal
@@ -121,7 +121,7 @@ Best practice:
 
 ## 6. Remote Desktop (RDP) Hardening
 
-### 6.1 Enable RDP (Jika Diperlukan)
+### 6.1 Aktifkan RDP (Jika Diperlukan)
 
 ```
 Settings > System > Remote Desktop
@@ -139,7 +139,7 @@ System Properties > Remote > Select Users
 
 ---
 
-### 6.3 RDP Security
+### 6.3 Keamanan RDP
 
 Rekomendasi:
 
@@ -149,9 +149,9 @@ Rekomendasi:
 
 ---
 
-## 7. Service Hardening
+## 7. Hardening Service
 
-### 7.1 Disable Service Tidak Diperlukan
+### 7.1 Nonaktifkan Service yang Tidak Diperlukan
 
 Contoh service yang **umumnya bisa dinonaktifkan** (sesuaikan kebutuhan):
 
@@ -172,7 +172,7 @@ services.msc
 
 ### 8.1 Startup Apps
 
-- Disable aplikasi startup tidak perlu
+- Nonaktifkan aplikasi startup yang tidak perlu
 
 Path:
 
@@ -184,24 +184,24 @@ Task Manager > Startup
 
 ### 8.2 Scheduled Tasks
 
-- Review scheduled task mencurigakan
-- Disable task yang tidak dikenal
+- Tinjau scheduled task yang mencurigakan
+- Nonaktifkan task yang tidak dikenal
 
 ---
 
-## 9. File System & Permission
+## 9. File System & Izin Akses
 
 ### 9.1 Folder Aplikasi
 
-- Batasi permission folder aplikasi
+- Batasi izin folder aplikasi
 - Hindari **Everyone : Full Control**
 
 ---
 
-### 9.2 Shared Folder (Jika Ada)
+### 9.2 Folder Bersama (Jika Ada)
 
 - Gunakan user khusus
-- Disable anonymous access
+- Nonaktifkan akses anonim
 
 ---
 
@@ -217,7 +217,7 @@ Cek:
 Get-WindowsOptionalFeature -Online -FeatureName SMB1Protocol
 ```
 
-Disable:
+Nonaktifkan:
 
 ```powershell
 Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol
@@ -227,7 +227,7 @@ Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol
 
 ### 10.2 Network Discovery
 
-- Disable jika tidak diperlukan
+- Nonaktifkan jika tidak diperlukan
 
 ```
 Control Panel > Network and Sharing Center
@@ -235,13 +235,13 @@ Control Panel > Network and Sharing Center
 
 ---
 
-## 11. Browser Hardening
+## 11. Hardening Browser
 
 Rekomendasi:
 
 - Gunakan Chrome / Firefox terbaru
-- Disable extension tidak perlu
-- Aktifkan auto update browser
+- Nonaktifkan ekstensi yang tidak perlu
+- Aktifkan pembaruan otomatis browser
 
 ---
 
@@ -251,9 +251,9 @@ Rekomendasi:
 
 Aktifkan logging untuk:
 
-- Login success / failure
-- System error
-- Application crash
+- Login berhasil / gagal
+- Error sistem
+- Aplikasi crash
 
 Path:
 
@@ -286,22 +286,22 @@ Rekomendasi:
 
 ---
 
-## 14. Physical Security
+## 14. Keamanan Fisik
 
-- Aktifkan auto-lock screen
-- Disable boot dari USB (jika memungkinkan)
+- Aktifkan kunci layar otomatis
+- Nonaktifkan boot dari USB (jika memungkinkan)
 - Password BIOS / UEFI (opsional)
 
 ---
 
 ## 15. Checklist Hardening
 
-- [ ] Local user digunakan
-- [ ] Password policy diterapkan
+- [ ] Akun lokal digunakan
+- [ ] Kebijakan password diterapkan
 - [ ] Windows Update aktif
-- [ ] Defender aktif & updated
+- [ ] Defender aktif & diperbarui
 - [ ] Firewall aktif
 - [ ] RDP dibatasi
 - [ ] Service tidak perlu dinonaktifkan
-- [ ] SMBv1 disabled
+- [ ] SMBv1 dinonaktifkan
 - [ ] Backup tersedia
